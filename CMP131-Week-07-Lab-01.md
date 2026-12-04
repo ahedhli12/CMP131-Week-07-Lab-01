@@ -592,23 +592,18 @@ When `sum_of_numbers.py` runs, it must:
 
 # Required Organization
 
-Organize the assignment as follows:
+Keep the following files in the repository root:
 
-* `Week-07`
-
-  * `Lab-01`
-
-    * `CMP131-Week-07-Lab-01.md`
-    * `AI-Use-Report.md`
-    * `src`
-
-      * `shipping_charges.py`
-      * `calories_burned.py`
-      * `sum_of_numbers.py`
+* `CMP131-Week-07-Lab-01.md`
+* `AI-Use-Policy.md`
+* `AI-Use-Report.md`
+* `shipping_charges.py`
+* `calories_burned.py`
+* `sum_of_numbers.py`
 
 # Submission Requirements
 
-Submit or push the complete `Lab-01` folder.
+Commit and push the files below to the repository you created in your own GitHub account. Submit your public repository link in Blackboard Ultra as directed.
 
 The submission must include:
 
